@@ -28,7 +28,7 @@ Once you have your terminal open, copy and paste the following command into your
 npm install
 ```
 
-Step 4. Run the 'package' script.
+## Step 4. Run the 'package' script.
 Once all the dependencies are installed, you can build the app by running this command:
 ```
 npm run package
