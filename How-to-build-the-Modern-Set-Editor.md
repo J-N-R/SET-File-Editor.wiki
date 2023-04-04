@@ -22,15 +22,15 @@ cd "Downloads/Set-File-Editor"
 On windows, you can open a folder in a terminal either by using the command prompt or the windows powershell. The simplest way you can do this is by opening your folder normally, type in "cmd" in the file path, and hitting enter.
 ![Using the windows explorer to open command prompt](https://user-images.githubusercontent.com/80438344/229422784-2ff82378-f009-4045-a162-15024f014b28.png)
 
-## Step 3. Run the 'package' script.
-Once you have your terminal open, just copy and paste the following command into your terminal, and run it.
-```
-npm run package
-```
-Then, you should be finished! The now built app will be located in Set-File-Editor/dist as either an exe, appimage, or dmg, depending on your platform.
-
-## Note:
-If step 3 doesn't work for you initially, you may need to run the following command first, which will install dependencies for you:
+## Step 3. Install dependencies
+Once you have your terminal open, copy and paste the following command into your terminal, and run it. This will automatically install what you need to build the app for yourself.
 ```
 npm install
 ```
+
+Step 4. Run the 'package' script.
+Once all the dependencies are installed, you can build the app by running this command:
+```
+npm run package
+```
+With that, you should be finished! The now built app will be located in Set-File-Editor/dist as either an exe, appimage, or dmg, depending on your platform.
